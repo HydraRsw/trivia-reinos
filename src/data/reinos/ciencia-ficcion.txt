@@ -1,0 +1,61 @@
+# Ciencia ficción|👽|Robots, aliens y futuros|#0f5560|Cine y series
+
+## Alien y Terminator|👾
+¿Cómo se llama la heroína de «Alien»?|Ellen Ripley|Sarah Connor|Dana Scully|Trinity
+¿Cómo se llama la nave de «Alien»?|Nostromo|Sulaco|Discovery|Serenity
+¿Quién dirigió «Alien» (1979)?|Ridley Scott|James Cameron|David Fincher|John Carpenter
+¿Cómo es la sangre del xenomorfo?|Ácida|Eléctrica|Helada|Invisible
+¿Qué sistema desata el apocalipsis en «Terminator»?|Skynet|HAL|Matrix|VIKI
+¿Quién interpreta al T-800?|Arnold Schwarzenegger|Sylvester Stallone|Dolph Lundgren|Robert Patrick
+¿De qué está hecho el T-1000?|De metal líquido|De titanio|De plasma|De carbono
+¿Qué frase famosa dice el T-800?|Volveré|Te encontré|Corre|Adiós, mundo
+
+## Matrix y Blade Runner|💊
+¿Cuál es el nombre de oficina de Neo?|Thomas Anderson|John Smith|Rick Deckard|Dade Murphy
+¿Quién ofrece las pastillas a Neo?|Morfeo|Trinity|El Oráculo|El agente Smith
+¿Quién interpreta a Neo?|Keanu Reeves|Will Smith|Tom Cruise|Brad Pitt
+¿Cuál es la última ciudad humana en «Matrix»?|Zion|Nexus|Eden|Babilonia
+¿Cómo se llaman los androides de «Blade Runner»?|Replicantes|Cylons|Sintéticos|Anfitriones
+¿Quién interpreta a Rick Deckard?|Harrison Ford|Rutger Hauer|Kurt Russell|Ryan Gosling
+¿En qué novela se basa «Blade Runner»?|¿Sueñan los androides con ovejas eléctricas?|Yo, robot|Neuromante|Solaris
+¿Quién escribió la novela en que se basa «Blade Runner»?|Philip K. Dick|Isaac Asimov|Arthur C. Clarke|William Gibson
+
+## Star Trek y Doctor Who|🖖
+¿Cómo se llama la nave más famosa de «Star Trek»?|Enterprise|Voyager|Defiant|Discovery One
+¿De qué planeta es Spock?|Vulcano|Romulus|Kronos|Andoria
+¿Qué desea Spock con su saludo?|Larga vida y prosperidad|Que la Fuerza te acompañe|Paz y amor|Buen viaje
+¿Quién es el capitán de la serie original?|James T. Kirk|Jean-Luc Picard|Benjamin Sisko|Kathryn Janeway
+¿Qué raza dice «la resistencia es inútil»?|Los Borg|Los Klingon|Los Romulanos|Los Ferengi
+¿Cómo se llama la nave del Doctor en «Doctor Who»?|TARDIS|Enterprise|Serenity|Rocinante
+¿Qué aspecto tiene la nave del Doctor?|Una cabina de policía azul|Un platillo volador|Un cohete rojo|Un autobús
+¿Qué enemigos gritan «¡Exterminar!»?|Los Daleks|Los Cybermen|Los Ood|Los Ángeles Llorosos
+
+## Dune y novelas|🏜️
+¿Quién escribió «Dune»?|Frank Herbert|Isaac Asimov|Ray Bradbury|Ursula K. Le Guin
+¿Qué planeta desértico es el centro de «Dune»?|Arrakis|Tatooine|Caladan|Giedi Prime
+¿Qué sustancia valiosa se extrae en «Dune»?|La especia|El coaxium|El unobtainium|El dilitio
+¿Qué criaturas gigantes viven en la arena de «Dune»?|Gusanos|Escorpiones|Serpientes|Lagartos
+¿Quién formuló las tres leyes de la robótica?|Isaac Asimov|Arthur C. Clarke|Philip K. Dick|Stanisław Lem
+¿Quién escribió «Fahrenheit 451»?|Ray Bradbury|George Orwell|Aldous Huxley|H. G. Wells
+¿Qué hacen los bomberos en «Fahrenheit 451»?|Quemar libros|Apagar incendios|Vigilar ciudades|Construir muros
+¿Cuál es la respuesta a la vida, el universo y todo lo demás?|42|7|1984|3,14
+
+## Jurassic Park y aventuras|🦖
+¿De dónde obtienen el ADN de dinosaurio en «Jurassic Park»?|De mosquitos en ámbar|De huesos|De huevos congelados|De plumas
+¿Quién dirigió «Jurassic Park»?|Steven Spielberg|George Lucas|Joe Johnston|Robert Zemeckis
+¿En qué isla está el parque original?|Isla Nublar|Isla Calavera|Isla Sorna|Isla Muerta
+¿Quién inventó la máquina del tiempo en «Volver al futuro»?|Doc Brown|Marty McFly|Biff Tannen|Strickland
+¿A qué velocidad debe ir el DeLorean?|88 millas por hora|100 millas por hora|60 millas por hora|120 millas por hora
+¿Qué quiere hacer E.T.?|Llamar a casa|Comer pizza|Conquistar la Tierra|Aprender a nadar
+¿Qué dulces llevan a E.T. hacia Elliott?|Reese's Pieces|M&M's|Skittles|Gomitas
+¿Qué cazan Peter, Ray y Egon?|Fantasmas|Extraterrestres|Vampiros|Dinosaurios
+
+## Espacio y futuro|🛰️
+¿Cómo se llama la computadora de «2001: Odisea del espacio»?|HAL 9000|MUTHUR|Skynet|TARS
+¿Cómo se llaman los nativos de Pandora en «Avatar»?|Na'vi|Fremen|Ewoks|Klingon
+¿Qué objeto distingue sueño y realidad para Cobb en «El origen»?|Un trompo|Una moneda|Un reloj|Un dado
+¿Quién interpreta a Cooper en «Interestelar»?|Matthew McConaughey|Matt Damon|Brad Pitt|Christian Bale
+¿Qué cultiva Mark Watney en «Marte»?|Papas|Maíz|Tomates|Trigo
+¿Qué forma tiene la escritura alienígena de «La llegada»?|Circular|Triangular|En zigzag|En espiral cuadrada
+¿Qué monumento aparece al final de «El planeta de los simios» (1968)?|La Estatua de la Libertad|La Torre Eiffel|El Big Ben|La Casa Blanca
+¿Qué detiene el crimen en «Minority Report»?|Personas que ven el futuro|Un satélite|Robots policías|Un suero

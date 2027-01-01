@@ -1,7 +1,8 @@
-import { useEffect, useState } from 'react';
-import { CROWN, STREAK_FOR_CROWN } from '../game/engine';
+import { useEffect, useState, type CSSProperties } from 'react';
+import { CROWN, SOLO_LIVES, STREAK_FOR_CROWN } from '../game/engine';
 import type { Player, Realm } from '../game/types';
 import type { ScreenProps } from './Lobby';
+import { Confetti } from './Confetti';
 import { Wheel } from './Wheel';
 
 function useMsLeft(msLeft: number, at: number): number {
@@ -21,6 +22,11 @@ function Timer({ snap, view }: Pick<ScreenProps, 'snap' | 'view'>) {
       <span>{Math.ceil(left / 1000)}</span>
     </div>
   );
+}
+
+function Countdown({ snap, view }: Pick<ScreenProps, 'snap' | 'view'>) {
+  const n = Math.max(1, Math.ceil(useMsLeft(view.msLeft, snap.at) / 1000));
+  return <b key={n} className="countdown" aria-hidden="true">{n}</b>;
 }
 
 function PlayerCard({ p, realm, view, you }: { p: Player; realm: Realm; view: ScreenProps['view']; you: string }) {
@@ -79,13 +85,15 @@ export function Board({ snap, view, realm, send }: ScreenProps & { realm: Realm 
 
   return (
     <div className="board">
-      <ul className="players">
+      <ul className={`players${view.solo ? ' alone' : ''}`}>
         {view.players.map((p) => <PlayerCard key={p.id} p={p} realm={realm} view={view} you={snap.you} />)}
-        {coronas && view.solo && <li className="lives">Vidas: {view.lives}</li>}
+        {coronas && view.solo && <li className="lives" role="img" aria-label={`Vidas: ${view.lives}`}>
+          {Array.from({ length: SOLO_LIVES }, (_, i) => <span key={i} className={i < view.lives ? '' : 'lost'}>❤️</span>)}
+        </li>}
       </ul>
 
       <section className="play" aria-live="polite">
-        {view.phase === 'ready' && <><h2>¡Prepárense!</h2><p>{view.settings.goal} preguntas, todos a la vez.</p><Timer snap={snap} view={view} /></>}
+        {view.phase === 'ready' && <><h2 className="pop">{view.solo ? '¡Prepárate!' : '¡Prepárense!'}</h2><Countdown snap={snap} view={view} /><p>{view.settings.goal} preguntas{view.solo ? '' : ', todos a la vez'}.</p></>}
 
         {(view.phase === 'spin' || view.phase === 'spinning') && (
           <>
@@ -113,7 +121,9 @@ export function Board({ snap, view, realm, send }: ScreenProps & { realm: Realm 
         )}
 
         {(view.phase === 'question' || view.phase === 'reveal') && view.question && (
-          <div className="question">
+          // La clave cambia con cada pregunta: así se repite la animación de entrada.
+          <div className={`question ${view.phase}`} key={`${view.round}-${view.spins}-${view.question.text}`}>
+            {view.phase === 'reveal' && view.answers[shownId]?.choice === view.correct && <Confetti pieces={view.crown ? 44 : 22} />}
             <p className={`tag c${view.category}`}>
               <span aria-hidden="true">{category.icon}</span> {category.name}
               {view.crown && ' · por la corona 👑'}
@@ -125,7 +135,7 @@ export function Board({ snap, view, realm, send }: ScreenProps & { realm: Realm 
                 const right = view.correct === i;
                 const wrong = view.correct !== null && !right && picked === i;
                 return (
-                  <button key={option} disabled={!canAnswer || waiting !== null} onClick={() => answer(i)}
+                  <button key={option} style={{ '--i': i } as CSSProperties} disabled={!canAnswer || waiting !== null} onClick={() => answer(i)}
                     className={`option${right ? ' right' : ''}${wrong ? ' wrong' : ''}${picked === i ? ' picked' : ''}`}>
                     <kbd>{right ? '✓' : wrong ? '✗' : i + 1}</kbd><span>{option}</span>
                   </button>
@@ -134,7 +144,7 @@ export function Board({ snap, view, realm, send }: ScreenProps & { realm: Realm 
             </div>
             {view.phase === 'question'
               ? <><Timer snap={snap} view={view} />{coronas && !myTurn && <p className="wait">Responde {active.name}</p>}</>
-              : <p className="verdict">{verdict(view, shownId, myTurn || !coronas, active.name)}</p>}
+              : <p className={`verdict ${view.answers[shownId]?.choice === view.correct ? 'yes' : 'no'}`}>{verdict(view, shownId, myTurn || !coronas, active.name)}</p>}
           </div>
         )}
       </section>

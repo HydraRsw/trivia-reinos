@@ -13,7 +13,7 @@ export const newCode = () =>
   Array.from(crypto.getRandomValues(new Uint32Array(CODE_LENGTH)), (n) => ALPHABET[n % ALPHABET.length]).join('');
 export const cleanCode = (text: string) =>
   [...text.toUpperCase()].filter((c) => ALPHABET.includes(c)).join('').slice(0, CODE_LENGTH);
-export const peerId = (code: string) => `trivia-reinos-v1-${code}`;
+export const peerId = (code: string) => `trivia-reinos-v2-${code}`;
 
 export const cleanName = (name: unknown) =>
   (typeof name === 'string' ? name.replace(/\s+/g, ' ').trim().slice(0, 16) : '') || 'Jugador';

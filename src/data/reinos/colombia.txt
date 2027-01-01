@@ -1,0 +1,61 @@
+# Colombia|🇨🇴|Cultura, comida y territorio|#8a5a00|Conocimiento
+
+## Territorio|🗺️
+¿Cuál es la capital de Colombia?|Bogotá|Medellín|Cali|Barranquilla
+¿Cuántos departamentos tiene Colombia?|32|30|28|33
+¿Cuál es la capital de Antioquia?|Medellín|Manizales|Pereira|Armenia
+¿Cuál es la capital del Huila?|Neiva|Ibagué|Florencia|Popayán
+¿Cuál es la capital de Nariño?|Pasto|Ipiales|Tumaco|Mocoa
+¿Qué río atraviesa Colombia de sur a norte y desemboca en Barranquilla?|El Magdalena|El Cauca|El Amazonas|El Atrato
+¿Cuál es la capital del departamento del Amazonas?|Leticia|Mitú|Inírida|San José del Guaviare
+¿Qué desierto está en el extremo norte del país?|La Guajira|La Tatacoa|Villa de Leyva|La Candelaria
+
+## Comida|🫓
+¿Qué se prepara con maíz y se come a cualquier hora?|La arepa|La oblea|El patacón|El pandebono
+¿De qué región es la bandeja paisa?|Antioquia y el Eje Cafetero|La costa Caribe|Los Llanos|Nariño
+¿De qué ciudad es típico el ajiaco?|Bogotá|Cali|Cartagena|Bucaramanga
+¿De qué departamento es típica la lechona?|Tolima|Boyacá|Cauca|Cesar
+¿Qué insecto se come tostado en Santander?|La hormiga culona|El grillo|El escarabajo|La abeja
+¿Qué se acostumbra poner dentro del chocolate caliente en Bogotá?|Queso|Limón|Huevo|Arroz
+¿De qué está hecho el patacón?|Plátano verde|Yuca|Papa|Maíz
+¿Qué postre navideño acompaña a los buñuelos?|La natilla|El flan|El tiramisú|El arroz con leche
+
+## Historia|🎺
+¿Qué se conmemora el 20 de julio?|El grito de independencia|La batalla de Boyacá|El Día del Trabajo|La Constitución
+¿En qué año fue el grito de independencia?|1810|1819|1821|1492
+¿Qué objeto desató la pelea del 20 de julio?|Un florero|Una espada|Una campana|Una bandera
+¿Qué pueblo indígena habitaba el altiplano de Bogotá?|Los muiscas|Los taironas|Los incas|Los wayúu
+¿Qué heroína de la independencia fue fusilada en 1817?|Policarpa Salavarrieta|Manuela Sáenz|Antonia Santos|Manuela Beltrán
+¿En qué año se promulgó la Constitución vigente?|1991|1886|1810|2000
+¿Qué político fue asesinado el 9 de abril de 1948?|Jorge Eliécer Gaitán|Luis Carlos Galán|Rafael Uribe Uribe|Álvaro Gómez
+¿Qué país se separó de Colombia en 1903?|Panamá|Venezuela|Ecuador|Costa Rica
+
+## Deportes|🚴
+¿Quién fue el goleador del Mundial de 2014?|James Rodríguez|Radamel Falcao|Juan Cuadrado|Carlos Bacca
+¿Qué apodo tiene Carlos Valderrama?|El Pibe|El Tino|El Tigre|El Tren
+¿Qué portero es famoso por el «escorpión»?|René Higuita|Óscar Córdoba|David Ospina|Faryd Mondragón
+¿En qué deporte brilló Mariana Pajón?|BMX|Patinaje|Atletismo|Natación
+¿Qué atleta ganó oro en triple salto en Río 2016?|Caterine Ibargüen|María Isabel Urrutia|Ximena Restrepo|Yuberjen Martínez
+¿Quién ganó el primer oro olímpico de Colombia?|María Isabel Urrutia|Mariana Pajón|Óscar Figueroa|Helmut Bellingrodt
+¿Quién fue campeón mundial de boxeo apodado Pambelé?|Antonio Cervantes|Rodrigo Valdez|Miguel Lora|Fidel Bassa
+¿En qué deporte corrió Juan Pablo Montoya?|Automovilismo|Ciclismo|Motociclismo|Atletismo
+
+## Cultura|🎭
+¿Qué escritor colombiano ganó el Nobel?|Gabriel García Márquez|Álvaro Mutis|José Eustasio Rivera|Jorge Isaacs
+¿Cómo se llama el pueblo de «Cien años de soledad»?|Macondo|Comala|Aracataca|Santa María
+¿Quién escribió «María»?|Jorge Isaacs|Rafael Pombo|José Asunción Silva|Tomás Carrasquilla
+¿Quién escribió «El renacuajo paseador»?|Rafael Pombo|Jairo Aníbal Niño|León de Greiff|Jorge Isaacs
+¿En qué ciudad se celebra el carnaval más grande del país?|Barranquilla|Pasto|Cali|Cartagena
+¿Qué feria anual celebra Medellín en agosto?|La Feria de las Flores|La Feria de Cali|El Reinado del Café|El Festival del Porro
+¿En qué ciudad está el Museo del Oro más importante?|Bogotá|Cartagena|Santa Marta|Medellín
+¿En qué mes se celebra la Feria de Cali?|Diciembre|Junio|Agosto|Febrero
+
+## Símbolos y naturaleza|🦅
+¿Cuál es el ave nacional?|El cóndor de los Andes|El colibrí|La guacamaya|El águila real
+¿Cuál es la flor nacional?|La orquídea|La rosa|El girasol|El clavel
+¿Cuál es el árbol nacional?|La palma de cera|La ceiba|El guayacán|El roble
+¿En qué valle crecen las famosas palmas de cera?|En Cocora|En el Valle de Aburrá|En Sibundoy|En Ubaté
+¿Qué color ocupa la mitad de la bandera?|El amarillo|El azul|El rojo|Todos igual
+¿Qué piedra preciosa hace famosa a Colombia?|La esmeralda|El rubí|El zafiro|El diamante
+¿Cómo llaman a Caño Cristales?|El río de los cinco colores|El río de sangre|El río sin fin|El río dormido
+¿Qué sombrero es símbolo nacional?|El vueltiao|El aguadeño|El charro|El panamá

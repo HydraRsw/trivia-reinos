@@ -1,0 +1,61 @@
+# Harry Potter|🪄|Exclusivo para magos|#4a1f63|Cine y series
+
+## Hogwarts|🏰
+¿Cuántas casas hay en Hogwarts?|Cuatro|Tres|Cinco|Siete
+¿Qué animal representa a Slytherin?|Una serpiente|Un león|Un tejón|Un águila
+¿Qué animal representa a Hufflepuff?|Un tejón|Un cuervo|Un lobo|Un ciervo
+¿Qué objeto asigna a los alumnos a sus casas?|El Sombrero Seleccionador|El Cáliz de Fuego|El Espejo de Oesed|El Pensadero
+¿De qué andén sale el expreso de Hogwarts?|9¾|7½|10|8¼
+¿Quién enseña Pociones cuando Harry llega a Hogwarts?|Severus Snape|Horace Slughorn|Pomona Sprout|Filius Flitwick
+¿Qué materia enseña Minerva McGonagall?|Transformaciones|Encantamientos|Herbología|Adivinación
+¿Quién es el guardián de las llaves y terrenos?|Hagrid|Filch|Firenze|Dobby
+
+## Hechizos|✨
+¿Qué hechizo desarma al oponente?|Expelliarmus|Stupefy|Protego|Lumos
+¿Qué hechizo enciende la punta de la varita?|Lumos|Nox|Incendio|Accio
+¿Qué hechizo hace levitar objetos?|Wingardium Leviosa|Alohomora|Accio|Reparo
+¿Qué hechizo abre cerraduras?|Alohomora|Colloportus|Obliviate|Expelliarmus
+¿Qué hechizo ahuyenta a los dementores?|Expecto Patronum|Riddikulus|Protego|Lumos Maxima
+¿Cuál es la maldición asesina?|Avada Kedavra|Crucio|Imperio|Sectumsempra
+¿Qué hechizo atrae objetos?|Accio|Depulso|Reducto|Reparo
+¿Qué hechizo se usa contra los boggarts?|Riddikulus|Impedimenta|Petrificus Totalus|Silencio
+
+## Personajes|🧙
+¿Cómo se llama la mejor amiga de Harry?|Hermione Granger|Ginny Weasley|Luna Lovegood|Cho Chang
+¿Cuál es el nombre real de Lord Voldemort?|Tom Riddle|Gellert Grindelwald|Salazar Slytherin|Barty Crouch
+¿Quién es el padrino de Harry?|Sirius Black|Remus Lupin|Peter Pettigrew|Arthur Weasley
+¿En qué animal se transforma Sirius?|Un perro|Un lobo|Un ciervo|Una rata
+¿Cuántos hermanos Weasley hay en total?|Siete|Cinco|Seis|Ocho
+¿Cómo se llaman los gemelos Weasley?|Fred y George|Bill y Charlie|Ron y Percy|Fred y Percy
+¿Quién mata a Dumbledore?|Severus Snape|Draco Malfoy|Voldemort|Bellatrix Lestrange
+¿Con quién se casa Harry?|Ginny Weasley|Hermione Granger|Cho Chang|Luna Lovegood
+
+## Criaturas y objetos|🦉
+¿Cómo se llama la lechuza de Harry?|Hedwig|Errol|Pigwidgeon|Fawkes
+¿Qué criatura es Buckbeak?|Un hipogrifo|Un dragón|Un fénix|Un thestral
+¿Qué criatura vive en la Cámara de los Secretos?|Un basilisco|Una acromántula|Un cancerbero|Un dragón
+¿Cómo se llama el perro de tres cabezas de Hagrid?|Fluffy|Fang|Norberto|Aragog
+¿Qué tipo de ser es Dobby?|Un elfo doméstico|Un duende|Un gnomo|Un trasgo
+¿Qué es un horrocrux?|Un objeto que guarda un trozo de alma|Una poción mortal|Un dragón negro|Un tipo de varita
+¿Qué muestra el Mapa del Merodeador?|Dónde está cada persona en Hogwarts|Los túneles del ministerio|El futuro|Los tesoros del lago
+¿Cuáles son las Reliquias de la Muerte?|Varita, piedra y capa|Espada, copa y diadema|Anillo, diario y copa|Varita, espada y libro
+
+## Libros y mundo mágico|📚
+¿Quién escribió la saga?|J. K. Rowling|C. S. Lewis|Rick Riordan|Suzanne Collins
+¿Cuántos libros tiene la saga principal?|Siete|Ocho|Seis|Cinco
+¿Cómo se titula el primer libro?|La piedra filosofal|La cámara secreta|El prisionero de Azkaban|El cáliz de fuego
+¿Qué es un «muggle»?|Una persona sin magia|Un mago tenebroso|Un fantasma|Un hijo de gigantes
+¿Cómo se llama la prisión de los magos?|Azkaban|Nurmengard|Durmstrang|Gringotts
+¿Quiénes dirigen el banco Gringotts?|Los duendes|Los elfos|Los centauros|Los magos del ministerio
+¿Cuántos jugadores tiene un equipo de quidditch?|Siete|Once|Cinco|Nueve
+¿Cuántos puntos da atrapar la snitch?|150|100|50|200
+
+## Películas|🎬
+¿Quién interpretó a Harry Potter?|Daniel Radcliffe|Rupert Grint|Tom Felton|Robert Pattinson
+¿Quién interpretó a Hermione?|Emma Watson|Bonnie Wright|Evanna Lynch|Emma Thompson
+¿Quién interpretó a Severus Snape?|Alan Rickman|Gary Oldman|Ralph Fiennes|Jason Isaacs
+¿Quién interpretó a Voldemort?|Ralph Fiennes|Alan Rickman|David Thewlis|Jason Isaacs
+¿Cuántas películas tiene la saga principal?|Ocho|Siete|Nueve|Seis
+¿Qué personaje interpretó Robert Pattinson?|Cedric Diggory|Viktor Krum|Oliver Wood|Neville Longbottom
+¿Quién dirigió la tercera película?|Alfonso Cuarón|Chris Columbus|Mike Newell|David Yates
+¿Quién protagoniza «Animales fantásticos»?|Newt Scamander|Jacob Kowalski|Albus Dumbledore|Credence Barebone

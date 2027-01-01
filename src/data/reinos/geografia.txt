@@ -1,0 +1,61 @@
+# Geografía|🌍|Capitales, banderas y monumentos|#17617a|Conocimiento
+
+## Capitales de América|🌎
+¿Cuál es la capital de Brasil?|Brasilia|Río de Janeiro|São Paulo|Salvador
+¿Cuál es la capital de Argentina?|Buenos Aires|Córdoba|Rosario|Mendoza
+¿Cuál es la capital de Perú?|Lima|Cuzco|Arequipa|Trujillo
+¿Cuál es la capital de Ecuador?|Quito|Guayaquil|Cuenca|Manta
+¿Cuál es la capital de Uruguay?|Montevideo|Punta del Este|Salto|Asunción
+¿Cuál es la capital de Costa Rica?|San José|San Salvador|Managua|Limón
+¿Cuál es la capital de Estados Unidos?|Washington D. C.|Nueva York|Filadelfia|Los Ángeles
+¿Cuál es la capital de Cuba?|La Habana|Santiago|Varadero|Santo Domingo
+
+## Capitales de Europa|🏰
+¿Cuál es la capital de Portugal?|Lisboa|Oporto|Coímbra|Faro
+¿Cuál es la capital de Suiza?|Berna|Zúrich|Ginebra|Basilea
+¿Cuál es la capital de Grecia?|Atenas|Salónica|Esparta|Creta
+¿Cuál es la capital de Noruega?|Oslo|Bergen|Estocolmo|Copenhague
+¿Cuál es la capital de Polonia?|Varsovia|Cracovia|Gdansk|Praga
+¿Cuál es la capital de Hungría?|Budapest|Bucarest|Viena|Belgrado
+¿Cuál es la capital de Irlanda?|Dublín|Cork|Belfast|Edimburgo
+¿Cuál es la capital de Austria?|Viena|Salzburgo|Graz|Innsbruck
+
+## Asia, África y Oceanía|🌏
+¿Cuál es la capital de Japón?|Tokio|Kioto|Osaka|Seúl
+¿Cuál es la capital de Turquía?|Ankara|Estambul|Esmirna|Antalya
+¿Cuál es la capital de la India?|Nueva Delhi|Bombay|Calcuta|Bangalore
+¿Cuál es la capital de Tailandia?|Bangkok|Phuket|Hanói|Manila
+¿Cuál es la capital de Marruecos?|Rabat|Casablanca|Marrakech|Fez
+¿Cuál es la capital de Kenia?|Nairobi|Mombasa|Kampala|Adís Abeba
+¿Cuál es la capital de Egipto?|El Cairo|Alejandría|Guiza|Luxor
+¿Cuál es la capital de Vietnam?|Hanói|Ciudad Ho Chi Minh|Da Nang|Bangkok
+
+## Banderas y países|🚩
+¿Qué país tiene una hoja de arce en su bandera?|Canadá|Estados Unidos|Austria|Suiza
+¿Qué país tiene un círculo rojo sobre blanco?|Japón|Corea del Sur|China|Bangladés
+¿Qué país tiene una bandera que no es cuadrada ni rectangular?|Nepal|Bután|Suiza|Sri Lanka
+¿Qué país tiene un cedro en su bandera?|Líbano|Siria|Israel|Chipre
+¿Cuántas estrellas tiene la bandera de Estados Unidos?|50|52|48|51
+¿Qué país tiene un águila devorando una serpiente?|México|Albania|Egipto|Ecuador
+¿Qué país es famoso por tener forma de bota?|Italia|Grecia|Croacia|Portugal
+¿Qué dos países de Sudamérica no tienen mar?|Bolivia y Paraguay|Uruguay y Bolivia|Ecuador y Paraguay|Perú y Bolivia
+
+## Ríos, montes y mares|🏔️
+¿Cuál es la montaña más alta sobre el nivel del mar?|El Everest|El K2|El Aconcagua|El Kilimanjaro
+¿Cuál es la montaña más alta de América?|El Aconcagua|El Chimborazo|El Denali|El Huascarán
+¿Cuál es el río más caudaloso del mundo?|El Amazonas|El Nilo|El Congo|El Misisipi
+¿Cuál es el lago más profundo del mundo?|El Baikal|El Victoria|El Superior|El Titicaca
+¿Cuál es el desierto cálido más grande?|El Sahara|El Arábigo|El Kalahari|El Atacama
+¿Qué cascada es la más alta del mundo?|Salto Ángel|Iguazú|Niágara|Victoria
+¿En qué país está el Salto Ángel?|Venezuela|Brasil|Guyana|Colombia
+¿Cuál es la isla más grande del mundo, sin contar continentes?|Groenlandia|Madagascar|Borneo|Nueva Guinea
+
+## Monumentos|🗼
+¿En qué país está el Taj Mahal?|India|Pakistán|Irán|Turquía
+¿En qué ciudad está la Torre Eiffel?|París|Lyon|Bruselas|Marsella
+¿En qué ciudad está el Cristo Redentor?|Río de Janeiro|São Paulo|Brasilia|Lisboa
+¿En qué país está Petra?|Jordania|Egipto|Israel|Siria
+¿En qué país está Angkor Wat?|Camboya|Tailandia|Vietnam|Birmania
+¿En qué país está Stonehenge?|Inglaterra|Irlanda|Escocia|Francia
+¿En qué ciudad está la Alhambra?|Granada|Sevilla|Córdoba|Toledo
+¿A qué país pertenece la Isla de Pascua y sus moáis?|Chile|Perú|Ecuador|Nueva Zelanda

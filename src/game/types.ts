@@ -16,6 +16,8 @@ export interface Realm {
   name: string;
   icon: string;
   tagline: string;
+  /** Sección del selector. */
+  group: string;
   /** Color de fondo del reino; siempre lleva texto blanco encima. */
   color: string;
   /** Siempre seis: son los sectores de la ruleta y las coronas. */

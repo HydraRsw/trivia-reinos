@@ -2,7 +2,7 @@
 
 Trivia multijugador en el navegador, con preguntas en español y partidas por temas.
 
-**Reinos:** Clásico, Musicales, Marvel, Anime, Videojuegos, Cine y series, Música y Multiverso (todos juntos).
+Hay 39 reinos y más de 1800 preguntas, en seis secciones: **Anime y manga**, **Cómics**, **Cine y series**, **Videojuegos**, **Música y teatro** y **Conocimiento**. Además están el **Clásico** (un poco de todo) y el **Multiverso** (todos los temas en una ruleta).
 
 **Modos**
 
@@ -40,20 +40,23 @@ En Windows, usa una carpeta con ruta corta: TypeScript falla si la ruta completa
 
 | Carpeta | Qué tiene |
 | --- | --- |
-| `src/data` | Preguntas, un archivo por reino |
+| `src/data/reinos` | Preguntas, un archivo de texto por reino |
 | `src/game` | Reglas del juego, sin interfaz ni red |
 | `src/net` | Salas: anfitrión, invitado y mensajes |
 | `src/components` | Interfaz |
 
-### Añadir preguntas
+### Añadir preguntas o reinos
 
-Una línea por pregunta, con la respuesta correcta primero:
+Cada reino es un archivo de texto en `src/data/reinos`. La respuesta correcta va siempre primero; el juego baraja las opciones.
 
 ```
+# Nombre|icono|descripción|#color|Sección
+
+## Categoría|icono
 ¿Pregunta?|Correcta|Incorrecta|Incorrecta|Incorrecta
 ```
 
-Para un reino nuevo, crea su archivo en `src/data` con seis categorías y súmalo en `src/data/index.ts`.
+Un reino nuevo necesita seis categorías con al menos ocho preguntas cada una, un color que se lea con texto blanco y una de las seis secciones. Aparece solo en el selector, el buscador y el Multiverso. `npm test` avisa si algo falta.
 
 ---
 

@@ -1,9 +1,11 @@
 import { useState, type FormEvent } from 'react';
+import { QUESTION_COUNT, REALMS } from '../data';
 import { AVATARS } from '../game/engine';
 import type { Settings } from '../game/types';
 import { CODE_LENGTH, cleanAvatar, cleanCode, cleanName } from '../net/protocol';
 import type { Profile } from '../net/table';
-import { ModePicker, RealmPicker, defaultGoal } from './Options';
+import { ModePicker, defaultGoal } from './Options';
+import { RealmPicker } from './RealmPicker';
 
 const KEY = 'trivia-reinos:perfil';
 function loadProfile(): Profile {
@@ -69,7 +71,7 @@ export function Home({ realm, invite, onRealm, onHost, onJoin }: Props) {
     <main className="home">
       <header>
         <h1>Trivia Reinos</h1>
-        <p>{invite ? 'Te invitaron a una partida. Elige tu nombre y entra.' : 'Elige un tema, reta a tus amigos y gana las coronas.'}</p>
+        <p>{invite ? 'Te invitaron a una partida. Elige tu nombre y entra.' : `${REALMS.length} temas y ${QUESTION_COUNT.toLocaleString('es')} preguntas. Elige uno y reta a tus amigos.`}</p>
       </header>
       {invite && <div className="pair">{profile}{joinForm}</div>}
       <section>

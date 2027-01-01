@@ -1,0 +1,61 @@
+# Deportes|🏅|Fútbol, básquet, F1 y más|#1f6f2e|Conocimiento
+
+## Mundiales de fútbol|🏆
+¿Qué país ganó más Mundiales masculinos hasta 2022?|Brasil|Alemania|Italia|Argentina
+¿Dónde se jugó el primer Mundial, en 1930?|Uruguay|Brasil|Italia|Francia
+¿Quién ganó el Mundial de 2010?|España|Países Bajos|Alemania|Uruguay
+¿Quién ganó el Mundial de 2014?|Alemania|Argentina|Brasil|Países Bajos
+¿Quién ganó el Mundial de 2018?|Francia|Croacia|Bélgica|Inglaterra
+¿Cuántos Mundiales ganó Pelé como jugador?|Tres|Dos|Cuatro|Uno
+¿Quién marcó el gol de «la mano de Dios»?|Diego Maradona|Mario Kempes|Pelé|Lionel Messi
+¿Qué alemán marcó 16 goles en Mundiales?|Miroslav Klose|Gerd Müller|Thomas Müller|Jürgen Klinsmann
+
+## Clubes y figuras|⚽
+¿Qué club ha ganado más Champions League?|Real Madrid|Milan|Bayern|Liverpool
+¿En la cantera de qué club europeo se formó Messi?|Barcelona|PSG|Manchester City|Real Madrid
+¿De qué país es Cristiano Ronaldo?|Portugal|España|Brasil|Italia
+¿Qué estadio es la casa del Barcelona?|Camp Nou|Santiago Bernabéu|Anfield|San Siro
+¿De qué ciudad es la Juventus?|Turín|Milán|Roma|Nápoles
+¿Qué clásico enfrenta a Boca Juniors y River Plate?|El Superclásico|El Clásico|El Derbi della Madonnina|El Fla-Flu
+¿Cómo se llama el principal torneo de clubes de Sudamérica?|Copa Libertadores|Copa América|Copa Sudamericana|Recopa
+¿De qué país es Kylian Mbappé?|Francia|Bélgica|Camerún|Senegal
+
+## Baloncesto|🏀
+¿En qué equipo ganó Michael Jordan sus seis anillos?|Chicago Bulls|Washington Wizards|Los Angeles Lakers|Boston Celtics
+¿Cuánto vale un tiro desde detrás del arco?|3 puntos|2 puntos|1 punto|4 puntos
+¿Qué jugador es famoso por sus triples con los Warriors?|Stephen Curry|LeBron James|Kevin Garnett|Shaquille O'Neal
+¿En qué equipo jugó Kobe Bryant toda su carrera en la NBA?|Lakers|Bulls|Celtics|Heat
+¿A qué altura está el aro?|3,05 m|2,80 m|3,50 m|2,50 m
+¿Cuántos minutos dura un partido de la NBA sin prórroga?|48|40|60|90
+¿De qué país es Giannis Antetokounmpo?|Grecia|Nigeria|Serbia|Turquía
+¿De qué país es Nikola Jokić?|Serbia|Croacia|Eslovenia|Grecia
+
+## Tenis y motor|🏎️
+¿Qué Grand Slam se juega sobre arcilla?|Roland Garros|Wimbledon|US Open|Abierto de Australia
+¿De qué país es Rafael Nadal?|España|Argentina|Italia|Portugal
+¿De qué país es Roger Federer?|Suiza|Austria|Alemania|Suecia
+¿De qué país es Novak Djokovic?|Serbia|Croacia|Rusia|Bulgaria
+¿Qué puntuación sigue a 30 en un juego de tenis?|40|45|35|50
+¿Qué dos pilotos comparten el récord de siete títulos de F1?|Schumacher y Hamilton|Senna y Prost|Vettel y Verstappen|Fangio y Lauda
+¿De qué país es Max Verstappen?|Países Bajos|Alemania|Austria|Dinamarca
+¿Qué color es emblema de Ferrari?|El rojo|El plateado|El azul|El naranja
+
+## Olímpicos|🥇
+¿En qué ciudad griega nacieron los Juegos antiguos?|Olimpia|Atenas|Delfos|Esparta
+¿Dónde fueron los Juegos de verano de 2024?|París|Tokio|Los Ángeles|Londres
+¿Dónde fueron los Juegos de 2016?|Río de Janeiro|Londres|Pekín|Atenas
+¿Qué nadador ganó 23 oros olímpicos?|Michael Phelps|Mark Spitz|Ian Thorpe|Ryan Lochte
+¿Qué gimnasta obtuvo el primer 10 perfecto olímpico?|Nadia Comăneci|Simone Biles|Olga Korbut|Larisa Latynina
+¿En qué deporte compite Simone Biles?|Gimnasia artística|Natación|Atletismo|Patinaje
+¿Cuántas pruebas tiene el decatlón?|10|7|5|12
+¿Qué tres deportes forman el triatlón?|Natación, ciclismo y carrera|Remo, tiro y carrera|Ciclismo, esgrima y natación|Esquí, tiro y carrera
+
+## Otros deportes|🥋
+¿De qué país es originario el judo?|Japón|Corea|China|Brasil
+¿De qué país es originario el taekwondo?|Corea|Japón|Tailandia|China
+¿Cuántos hoyos tiene un campo de golf estándar?|18|9|20|12
+¿Cuántas casillas tiene un tablero de ajedrez?|64|49|81|100
+¿Cuántos jugadores de un equipo defienden en el campo en béisbol?|Nueve|Once|Siete|Diez
+¿Cuántos puntos vale un touchdown, sin la conversión?|6|7|3|5
+¿Cuántos jugadores por equipo hay en la cancha de voleibol?|Seis|Cinco|Siete|Ocho
+¿Quién «flotaba como mariposa y picaba como abeja»?|Muhammad Ali|Mike Tyson|Joe Frazier|George Foreman

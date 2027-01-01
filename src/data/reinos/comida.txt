@@ -1,0 +1,61 @@
+# Comida del mundo|🍜|Para jugar con hambre|#9c3d0a|Conocimiento
+
+## Platos de América|🌮
+¿De qué país son los tacos?|México|España|Colombia|Perú
+¿De qué país es el ceviche más famoso?|Perú|Chile|México|Ecuador
+¿Cuál es el ingrediente principal del guacamole?|Aguacate|Tomate|Pepino|Calabacín
+¿Qué país es famoso por el asado y el mate?|Argentina|México|Cuba|Panamá
+¿De qué país es la feijoada?|Brasil|Portugal|Bolivia|Uruguay
+¿De qué país son las pupusas?|El Salvador|Honduras|Cuba|Chile
+¿Qué se envuelve en hojas de maíz o plátano al vapor?|El tamal|La arepa|El sándwich|El burrito
+¿Con qué acompaña Canadá las papas en la poutine?|Queso y salsa de carne|Mayonesa|Chocolate|Guacamole
+
+## Platos de Europa|🍝
+¿De qué país es la paella?|España|Italia|Portugal|Francia
+¿De qué ciudad italiana es la pizza margarita?|Nápoles|Roma|Milán|Venecia
+¿De qué país es el croissant, tal como lo conocemos?|Francia|Italia|Suiza|Bélgica
+¿De qué país es la moussaka más conocida?|Grecia|España|Polonia|Irlanda
+¿Qué lleva la carbonara tradicional?|Huevo, queso y guanciale|Crema y champiñones|Tomate y albahaca|Atún y aceitunas
+¿Qué plato británico combina pescado frito y papas?|Fish and chips|Shepherd's pie|Haggis|Bangers and mash
+¿De qué país es el goulash?|Hungría|Alemania|Rusia|Suecia
+¿Cuál es el ingrediente principal de la tortilla española, además del huevo?|Papa|Maíz|Arroz|Harina
+
+## Platos de Asia|🍣
+¿De qué país es el sushi?|Japón|China|Corea|Tailandia
+¿De qué país es el kimchi?|Corea|Japón|Vietnam|China
+¿De qué país es el pad thai?|Tailandia|Vietnam|Filipinas|India
+¿De qué país es el pho?|Vietnam|Laos|China|Tailandia
+¿Qué es el tofu?|Cuajada de soya|Queso de cabra|Pasta de arroz|Pescado seco
+¿Qué pasta picante verde acompaña al sushi?|El wasabi|El miso|El pesto|El chimichurri
+¿De qué se hace el hummus?|Garbanzos|Lentejas|Habas verdes|Berenjena
+¿Qué es el naan?|Un pan de la India|Una sopa|Un postre|Un té
+
+## Postres y dulces|🍰
+¿Qué sabor tiene el tiramisú?|Café|Limón|Fresa|Menta
+¿De qué fruto sale el chocolate?|Cacao|Café|Coco|Algarrobo
+¿De qué país es el gelato?|Italia|Francia|España|Turquía
+¿De qué está hecho el merengue?|Claras de huevo y azúcar|Crema y miel|Harina y leche|Gelatina y fruta
+¿De qué se hace el mazapán?|Almendras y azúcar|Maní y sal|Coco y leche|Avena y miel
+¿De dónde es la tarta Sacher?|Viena|París|Berlín|Praga
+¿Qué postre se quema por encima con soplete?|La crème brûlée|El cheesecake|El mousse|La panna cotta
+¿Qué insecto produce la miel?|La abeja|La avispa|La hormiga|La mariposa
+
+## Bebidas|☕
+¿De qué planta se hace el tequila?|Agave azul|Caña de azúcar|Cebada|Maíz
+¿De qué se hace el ron?|Caña de azúcar|Uva|Papa|Agave
+¿De qué fruta se hace el vino?|Uva|Manzana|Cereza|Pera
+¿De qué se hace la sidra?|Manzana|Naranja|Uva|Piña
+¿De qué región proviene el champán?|Champaña, en Francia|Toscana, en Italia|La Rioja, en España|Baviera, en Alemania
+¿Qué lleva un capuchino además de café?|Leche espumada|Helado|Crema batida y ron|Limón
+¿Qué país es el mayor productor de café?|Brasil|Colombia|Vietnam|Etiopía
+¿Qué sabores combina la piña colada?|Piña y coco|Piña y mango|Coco y fresa|Limón y menta
+
+## Ingredientes|🧂
+¿Cuál es la especia más cara por peso?|El azafrán|La canela|La pimienta|La vainilla
+¿Qué sustancia hace picante al chile?|La capsaicina|La cafeína|La lactosa|El mentol
+¿De qué leche es tradicionalmente la mozzarella de Campania?|De búfala|De cabra|De oveja|De yegua
+¿Qué es botánicamente un tomate?|Una fruta|Una raíz|Una hoja|Un tubérculo
+¿Qué fruta es rica en potasio y se pela fácil?|El banano|La uva|La cereza|El kiwi
+¿De qué está hecho el pan básicamente?|Harina y agua|Arroz y huevo|Leche y azúcar|Maíz y aceite
+¿Qué le da sabor al pesto genovés?|Albahaca|Cilantro|Perejil|Menta
+¿Qué queso azul es famoso de Francia?|Roquefort|Gorgonzola|Cheddar|Gouda

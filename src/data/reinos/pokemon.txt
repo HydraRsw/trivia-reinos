@@ -1,0 +1,61 @@
+# Pokémon|🔴|Hazte con todas|#a61c1c|Videojuegos
+
+## Kanto|🗺️
+¿Cuántos Pokémon había en la primera generación?|151|150|100|251
+¿Cuáles son los iniciales de Kanto?|Bulbasaur, Charmander y Squirtle|Chikorita, Cyndaquil y Totodile|Treecko, Torchic y Mudkip|Turtwig, Chimchar y Piplup
+¿Qué profesor entrega el primer Pokémon en Kanto?|Oak|Elm|Abedul (Birch)|Rowan
+¿De qué tipo es el gimnasio de Brock?|Roca|Agua|Planta|Fuego
+¿De qué tipo es el gimnasio de Misty?|Agua|Hielo|Hada|Eléctrico
+¿Quién es el líder del Team Rocket?|Giovanni|Lance|Cyrus|N
+¿Qué Pokémon bloquea el camino dormido en Kanto?|Snorlax|Slowpoke|Jigglypuff|Munchlax
+¿En qué pueblo empieza la aventura de Kanto?|Pueblo Paleta|Pueblo Lavanda|Ciudad Verde|Ciudad Plateada
+
+## Tipos|🔥
+¿Qué tipo es fuerte contra Agua?|Eléctrico|Fuego|Roca|Tierra
+¿Qué tipo es inmune a los ataques eléctricos?|Tierra|Agua|Acero|Roca
+¿Qué tipo es inmune a los ataques de Dragón?|Hada|Acero|Hielo|Normal
+¿Cuántos tipos hay desde la sexta generación?|18|15|17|20
+¿De qué tipo es Gengar?|Fantasma y Veneno|Siniestro|Psíquico|Fantasma y Siniestro
+¿De qué tipo es Gyarados?|Agua y Volador|Agua y Dragón|Dragón|Agua y Siniestro
+¿De qué tipo es Lucario?|Lucha y Acero|Lucha y Psíquico|Acero|Siniestro y Lucha
+¿De qué tipo es Charizard?|Fuego y Volador|Fuego y Dragón|Fuego|Dragón y Volador
+
+## Evoluciones|✨
+¿En qué evoluciona Pikachu?|Raichu|Pichu|Jolteon|Electabuzz
+¿Qué piedra hace evolucionar a Pikachu?|Piedra Trueno|Piedra Fuego|Piedra Lunar|Piedra Solar
+¿En qué evoluciona Magikarp?|Gyarados|Dragonair|Milotic|Seaking
+¿En qué evoluciona Eevee con una Piedra Agua?|Vaporeon|Glaceon|Flareon|Leafeon
+¿Cuántas evoluciones tiene Eevee?|Ocho|Siete|Cinco|Nueve
+¿Cómo evoluciona Haunter a Gengar?|Por intercambio|Con una piedra|Al nivel 50|De noche
+¿En qué evoluciona Ralts primero?|Kirlia|Gardevoir|Gallade|Mawile
+¿En qué evoluciona Dratini primero?|Dragonair|Dragonite|Altaria|Gyarados
+
+## Legendarios|🌟
+¿Qué Pokémon fue creado a partir del ADN de Mew?|Mewtwo|Ditto|Lugia|Deoxys
+¿Cuáles son las tres aves legendarias de Kanto?|Articuno, Zapdos y Moltres|Lugia, Ho-Oh y Celebi|Raikou, Entei y Suicune|Latios, Latias y Rayquaza
+¿Qué legendario amplió la tierra?|Groudon|Kyogre|Rayquaza|Regirock
+¿Qué legendario amplió los mares?|Kyogre|Groudon|Lugia|Palkia
+¿Qué legendario controla el tiempo?|Dialga|Palkia|Giratina|Arceus
+¿Qué legendario controla el espacio?|Palkia|Dialga|Giratina|Deoxys
+¿Qué Pokémon es considerado el creador del universo?|Arceus|Mew|Rayquaza|Giratina
+¿Qué legendario detiene a Groudon y Kyogre?|Rayquaza|Jirachi|Latios|Deoxys
+
+## Regiones y juegos|🎮
+¿En qué región transcurren «Oro» y «Plata»?|Johto|Hoenn|Sinnoh|Kalos
+¿En qué región transcurren «Rubí» y «Zafiro»?|Hoenn|Johto|Teselia|Alola
+¿En qué país se inspira la región de Kalos?|Francia|España|Italia|Reino Unido
+¿En qué lugar se inspira la región de Alola?|Hawái|Australia|Jamaica|Filipinas
+¿En qué país se inspira la región de Paldea?|España|Francia|Portugal|Grecia
+¿En qué país se inspira la región de Galar?|Reino Unido|Alemania|Irlanda|Noruega
+¿En qué año salió «Pokémon GO»?|2016|2014|2018|2012
+¿Qué estudio desarrolla los juegos principales?|Game Freak|HAL Laboratory|Nintendo EPD|Intelligent Systems
+
+## Anime y curiosidades|⚡
+¿Cómo se llama el trío del Team Rocket del anime?|Jessie, James y Meowth|Butch, Cassidy y Persian|Archie, Maxie y Mewtwo|Giovanni, James y Jessie
+¿Por qué es especial el Meowth del Team Rocket?|Habla como los humanos|Es de otro color|Vuela|Mide dos metros
+¿De qué pueblo es Ash?|Pueblo Paleta|Pueblo Primavera|Pueblo Raíz|Ciudad Celeste
+¿Qué enfermera atiende en los centros Pokémon?|Joy|Jenny|Misty|Dawn
+¿Qué hace Jigglypuff cuando todos se duermen con su canto?|Les pinta la cara|Se va llorando|Baila|Les roba comida
+¿Qué Pokémon lleva el cráneo de su madre?|Cubone|Marowak|Houndour|Duskull
+¿Qué Pokémon puede transformarse en cualquier otro?|Ditto|Mew|Zorua|Porygon
+¿Qué significa «Pokémon»?|Pocket Monsters|Poke Monday|Popular Monsters|Power Monkeys

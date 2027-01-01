@@ -1,0 +1,61 @@
+# Tecnología e internet|💻|Código, redes y gadgets|#2a4d8f|Conocimiento
+
+## Empresas y fundadores|🏢
+¿Quién fundó Microsoft junto a Paul Allen?|Bill Gates|Steve Jobs|Larry Page|Michael Dell
+¿Quiénes fundaron Google?|Larry Page y Sergey Brin|Steve Jobs y Steve Wozniak|Bill Gates y Paul Allen|Jeff Bezos y Elon Musk
+¿Quién fundó Amazon?|Jeff Bezos|Elon Musk|Jack Dorsey|Reed Hastings
+¿Quién fundó Facebook?|Mark Zuckerberg|Kevin Systrom|Jack Dorsey|Evan Spiegel
+¿Qué vendía Amazon al principio?|Libros|Ropa|Música|Juguetes
+¿De qué país es Samsung?|Corea del Sur|Japón|China|Taiwán
+¿De qué país es Spotify?|Suecia|Estados Unidos|Finlandia|Reino Unido
+¿De qué país es Nokia?|Finlandia|Suecia|Japón|Alemania
+
+## Programación|👩‍💻
+¿Qué significa HTML?|HyperText Markup Language|High Tech Modern Language|Home Tool Markup Language|Hyperlink Text Mode Language
+¿Para qué sirve CSS?|Dar estilo a páginas web|Guardar datos|Crear servidores|Comprimir archivos
+¿Qué lenguaje debe su nombre a un grupo cómico británico?|Python|Java|Ruby|Perl
+¿Quién creó Linux?|Linus Torvalds|Richard Stallman|Ken Thompson|Dennis Ritchie
+¿Qué empresa creó React?|Facebook (Meta)|Google|Microsoft|Twitter
+¿Para qué sirve Git?|Controlar versiones de código|Editar imágenes|Navegar por internet|Diseñar circuitos
+¿En qué base cuenta el sistema binario?|2|10|8|16
+¿Quién es considerada la primera programadora?|Ada Lovelace|Grace Hopper|Margaret Hamilton|Hedy Lamarr
+
+## Internet y redes|🌐
+¿Quién inventó la World Wide Web?|Tim Berners-Lee|Vint Cerf|Bill Gates|Steve Jobs
+¿Qué significa «www»?|World Wide Web|World Web Wide|Wide World Web|Web World Wide
+¿Cómo se llamaba antes la red X?|Twitter|Vine|Tumblr|Periscope
+¿Cuál fue el límite original de caracteres de Twitter?|140|280|100|160
+¿Qué empresa compró YouTube en 2006?|Google|Microsoft|Yahoo|Facebook
+¿De qué empresa es TikTok originalmente?|ByteDance|Tencent|Alibaba|Meta
+¿Qué significa la «S» de HTTPS?|Secure|Server|Speed|System
+¿Qué animal aparece en el logo de Firefox?|Un zorro|Un lobo|Un gato|Un oso
+
+## Hardware|🖥️
+¿Qué significa CPU?|Unidad central de procesamiento|Control de potencia universal|Centro de programas útiles|Computadora personal única
+¿Qué significa RAM?|Memoria de acceso aleatorio|Memoria rápida automática|Registro de archivos múltiples|Red de acceso móvil
+¿Qué componente se especializa en gráficos?|La GPU|El SSD|La fuente|El BIOS
+¿Cuántos bits tiene un byte?|8|4|16|10
+¿Qué es más rápido para guardar datos?|Un SSD|Un disco duro mecánico|Un disquete|Un CD
+¿Qué significa USB?|Universal Serial Bus|United System Board|Universal Storage Box|Ultra Speed Bus
+¿Qué conecta dispositivos sin cable a corta distancia?|Bluetooth|HDMI|Ethernet|VGA
+¿Cuántos megabytes tiene un gigabyte en base decimal?|1000|100|10 000|512
+
+## Celulares y Apple|📱
+¿En qué año se presentó el primer iPhone?|2007|2005|2010|2003
+¿Quién presentó el primer iPhone?|Steve Jobs|Tim Cook|Steve Wozniak|Jony Ive
+¿Quién cofundó Apple con Steve Jobs?|Steve Wozniak|Bill Gates|Tim Cook|Paul Allen
+¿Qué empresa desarrolla Android?|Google|Samsung|Apple|Huawei
+¿Cómo se llama el asistente de voz de Apple?|Siri|Alexa|Cortana|Bixby
+¿Cómo se llama el asistente de voz de Amazon?|Alexa|Siri|Cortana|Google
+¿Qué juego traían los Nokia clásicos?|Snake|Tetris|Pac-Man|Candy Crush
+¿De qué dispositivo de música es la frase «1000 canciones en tu bolsillo»?|El iPod|El Walkman|El Zune|El Discman
+
+## Cultura digital|😹
+¿Qué raza de perro protagoniza el meme «Doge»?|Shiba inu|Akita|Corgi|Husky
+¿Qué es un «Rickroll»?|Engañar con un enlace a Rick Astley|Un baile de robots|Un virus|Un tipo de emoji
+¿Qué canción suena en un Rickroll?|Never Gonna Give You Up|Take On Me|Together Forever|Africa
+¿Cuál fue la primera criptomoneda?|Bitcoin|Ethereum|Dogecoin|Litecoin
+¿Qué seudónimo usó quien creó Bitcoin?|Satoshi Nakamoto|Vitalik Buterin|Hal Finney|Craig Wright
+¿Qué computadora venció a Kaspárov en 1997?|Deep Blue|Watson|AlphaGo|HAL
+¿Cómo se llama la prueba para saber si una máquina parece humana?|Test de Turing|Test de Rorschach|Prueba de Voight|Test de Mohs
+¿De qué idioma viene la palabra «emoji»?|Japonés|Inglés|Coreano|Chino

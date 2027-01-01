@@ -2,7 +2,8 @@ import { useState } from 'react';
 import { MAX_PLAYERS } from '../game/engine';
 import type { Action, View } from '../game/types';
 import type { Snapshot } from '../net/table';
-import { MODES, ModePicker, RealmPicker } from './Options';
+import { MODES, ModePicker } from './Options';
+import { RealmPicker } from './RealmPicker';
 
 export interface ScreenProps {
   snap: Snapshot;

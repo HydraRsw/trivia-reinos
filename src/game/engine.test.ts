@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'vitest';
+import { findRealm } from '../data';
 import { act, addPlayer, newGame, setConnected, tick, viewFor } from './engine';
 import type { Game, Mode } from './types';
 
@@ -118,12 +119,13 @@ test('la vista no filtra la respuesta ni lo que eligieron los demás', () => {
 
 test('no repite preguntas hasta agotar la categoría', () => {
   let g = start('coronas', 6);
+  const pool = findRealm('clasico')!.categories[0].questions.length;
   const seen: string[] = [];
-  for (let i = 0; i < 12; i++) {
+  for (let i = 0; i < pool; i++) {
     g = play({ ...g, phase: 'spin', turn: 0 }, false);
     seen.push(g.question!.id);
   }
-  expect(new Set(seen).size).toBe(12);
+  expect(new Set(seen).size).toBe(pool);
   g = play({ ...g, phase: 'spin', turn: 0 }, false);
   expect(seen).toContain(g.question!.id);
 });

@@ -1,0 +1,61 @@
+# Ciencia y naturaleza|🧬|Del átomo a las ballenas|#0e6b5c|Conocimiento
+
+## Espacio|🪐
+¿Cuál es el planeta más cercano al Sol?|Mercurio|Venus|Marte|Tierra
+¿Cuál es el planeta más caliente del sistema solar?|Venus|Mercurio|Marte|Júpiter
+¿Cuál es la estrella más cercana a la Tierra?|El Sol|Próxima Centauri|Sirio|Betelgeuse
+¿Cómo se llama nuestra galaxia?|Vía Láctea|Andrómeda|Sombrero|Triángulo
+¿Qué planeta gira casi acostado?|Urano|Neptuno|Saturno|Marte
+¿Cuánto tarda aproximadamente la luz del Sol en llegar a la Tierra?|8 minutos|8 segundos|1 hora|1 día
+¿Qué cuerpo dejó de ser planeta en 2006?|Plutón|Ceres|Eris|Caronte
+¿Quién fue el primer ser humano en el espacio?|Yuri Gagarin|Neil Armstrong|Alan Shepard|John Glenn
+
+## Animales|🐋
+¿Cuál es el animal más grande del mundo?|La ballena azul|El elefante africano|El tiburón ballena|El calamar gigante
+¿Cuál es el animal terrestre más rápido?|El guepardo|El león|El antílope|El caballo
+¿Cuántas patas tiene una araña?|Ocho|Seis|Diez|Doce
+¿Qué mamífero pone huevos?|El ornitorrinco|El canguro|El delfín|El castor
+¿Qué come casi exclusivamente el panda gigante?|Bambú|Eucalipto|Peces|Miel
+¿Cuál es el animal más alto?|La jirafa|El elefante|El avestruz|El camello
+¿Qué ave puede volar hacia atrás?|El colibrí|El halcón|El pingüino|La paloma
+En los caballitos de mar, ¿quién lleva las crías en una bolsa?|El macho|La hembra|Ambos por turnos|Ninguno
+
+## Cuerpo humano|🫀
+¿Cuál es el hueso más largo del cuerpo?|El fémur|La tibia|El húmero|La columna
+¿Cuántas cavidades tiene el corazón?|Cuatro|Dos|Tres|Seis
+¿Qué órgano produce la insulina?|El páncreas|El hígado|El riñón|El bazo
+¿Cuál es el órgano interno más grande?|El hígado|El estómago|El corazón|El riñón
+¿Cuántos dientes suele tener un adulto, con las muelas del juicio?|32|28|30|36
+¿Qué vitamina ayuda a producir la piel con el sol?|La D|La C|La A|La K
+¿Dónde está el hueso más pequeño?|En el oído|En la nariz|En la mano|En el pie
+¿Qué órganos filtran la sangre y producen orina?|Los riñones|Los pulmones|Los bronquios|Las amígdalas
+
+## Química|⚗️
+¿Cuál es la fórmula del agua?|H₂O|CO₂|O₂|NaCl
+¿Cuál es el símbolo de la plata?|Ag|Pl|Au|Pt
+¿Cuál es el gas más abundante de la atmósfera?|Nitrógeno|Oxígeno|Argón|Dióxido de carbono
+¿Qué es el NaCl?|Sal común|Azúcar|Bicarbonato|Vinagre
+¿Qué metal es líquido a temperatura ambiente?|El mercurio|El plomo|El aluminio|El zinc
+¿De qué elemento están hechos el diamante y el grafito?|Carbono|Silicio|Hierro|Azufre
+¿Qué pH tiene una sustancia neutra?|7|0|14|10
+¿Quién ordenó la tabla periódica en 1869?|Dmitri Mendeléyev|Antoine Lavoisier|John Dalton|Louis Pasteur
+
+## Física|🧲
+¿Qué unidad mide la fuerza?|Newton|Joule|Vatio|Pascal
+¿Qué unidad mide la resistencia eléctrica?|Ohmio|Voltio|Amperio|Faradio
+¿A qué velocidad viaja la luz, aproximadamente?|300 000 km/s|150 000 km/s|30 000 km/s|3 000 km/s
+¿A cuántos grados Celsius hierve el agua a nivel del mar?|100|90|120|212
+¿Por dónde no se propaga el sonido?|Por el vacío|Por el agua|Por el acero|Por el aire
+¿Quién formuló la ley de la gravitación universal?|Isaac Newton|Albert Einstein|Arquímedes|Michael Faraday
+¿Qué dice la ecuación más famosa de Einstein?|E = mc²|F = ma|V = IR|PV = nRT
+¿Qué tipo de energía tiene un objeto en movimiento?|Cinética|Potencial|Química|Nuclear
+
+## Dinosaurios y Tierra|🦕
+¿Cuál era el famoso depredador de brazos cortos?|Tiranosaurio rex|Triceratops|Diplodocus|Anquilosaurio
+¿Cuántos cuernos tenía el triceratops en la cara?|Tres|Dos|Uno|Cuatro
+¿Qué se cree que causó la gran extinción de los dinosaurios?|Un asteroide|Una guerra|Un terremoto|Un virus
+¿Qué animales actuales descienden de los dinosaurios?|Las aves|Los cocodrilos|Las tortugas|Las ranas
+¿Cómo se llama el supercontinente antiguo?|Pangea|Atlantis|Oceanía|Eurasia
+¿Cuál es la capa más interna de la Tierra?|El núcleo|El manto|La corteza|La litosfera
+¿Qué escala clásica mide la magnitud de los sismos?|Richter|Mohs|Beaufort|Kelvin
+¿Cómo se llama la roca fundida que sale de un volcán?|Lava|Granito|Basalto frío|Ceniza

@@ -1,4 +1,5 @@
 import { ranking } from '../game/engine';
+import { Confetti } from './Confetti';
 import type { ScreenProps } from './Lobby';
 
 export function Results({ snap, view, send }: ScreenProps) {
@@ -15,12 +16,15 @@ export function Results({ snap, view, send }: ScreenProps) {
       : `${top.score.toLocaleString('es')} puntos`
     : winners.length > 1 ? '¡Empate!' : winners[0].id === snap.you ? '¡Ganaste!' : `Gana ${winners[0].name}`;
 
+  const celebrate = view.solo ? !coronas || top.crowns.length >= view.settings.goal : winners.some((p) => p.id === snap.you);
+
   return (
     <div className="results">
+      {celebrate && <Confetti pieces={44} />}
       <h1>{title}</h1>
       <ol className="panel">
-        {list.map((p) => (
-          <li key={p.id} className={p === me ? 'me' : ''}>
+        {list.map((p, i) => (
+          <li key={p.id} className={p === me ? 'me' : ''} style={{ animationDelay: `${0.25 + i * 0.12}s` }}>
             <span aria-hidden="true">{p.avatar}</span>
             <strong>{p.name}</strong>
             <b>{coronas ? `${p.crowns.length} de ${view.settings.goal} coronas` : `${p.score.toLocaleString('es')} puntos`}</b>
